@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт-визитка</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6e8efb, #a777e3);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #444;
+        }
+        
+        .about {
+            background-color: white;
+        }
+        
+        .skills {
+            background-color: #f9f9f9;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .contact {
+            background: linear-gradient(135deg, #6e8efb, #a777e3);
+            color: white;
+            text-align: center;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #6e8efb;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 40px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <!-- Замените на ссылку на ваше реальное фото -->
+            <img src="https://placehold.co/150x150/6e8efb/white?text=Фото" alt="Профильное фото" class="profile-img">
+            <h1>Иван Иванов</h1>
+            <p class="tagline">Веб-разработчик и дизайнер</p>
+        </div>
+    </header>
+    
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <p>Привет! Меня зовут Иван, и я занимаюсь веб-разработкой уже более 5 лет. Я специализируюсь на создании современных, адаптивных и функциональных веб-сайтов, которые помогают бизнесу достигать своих целей.</p>
+            <p>Мой подход сочетает в себе техническое мастерство и творческое видение, что позволяет создавать продукты, которые не только прекрасно выглядят, но и эффективно работают.</p>
+        </div>
+    </section>
+    
+    <section class="skills">
+        <div class="container">
+            <h2 class="section-title">Мои навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Веб-разработка</h3>
+                    <p>HTML, CSS, JavaScript, React, Node.js</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Дизайн</h3>
+                    <p>UI/UX дизайн, Adobe Photoshop, Figma</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Оптимизация</h3>
+                    <p>SEO, производительность, доступность</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь со мной</h2>
+            <p>Готовы начать новый проект? Давайте обсудим, как я могу помочь!</p>
+            <a href="mailto:example@email.com" class="btn">Написать мне</a>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 Мой сайт-визитка. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
